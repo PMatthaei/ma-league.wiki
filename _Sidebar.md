@@ -5,3 +5,4 @@
 
 [home]: https://github.com/myproject/wiki/Home
 [remote]: https://github.com/PMatthaei/ma-league/wiki/Run-experiments-on-remote-machines
+[locally]: https://github.com/PMatthaei/ma-league/wiki/Run-experiments-on-remote-machines
