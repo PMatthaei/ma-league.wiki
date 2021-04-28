@@ -1,5 +1,6 @@
 * [Home][home]
 * [Getting Started][started]
+* [Configure Experiments][config]
 * [Run Experiments][home]
     * [Locally][locally]
     * [On remote machines][remote]
@@ -8,3 +9,4 @@
 [remote]: https://github.com/PMatthaei/ma-league/wiki/Run-experiments-on-remote-machines
 [locally]: https://github.com/PMatthaei/ma-league/wiki
 [started]: https://github.com/PMatthaei/ma-league/wiki/Getting-started
+[config]: https://github.com/PMatthaei/ma-league/wiki/Configure-your-experiment
