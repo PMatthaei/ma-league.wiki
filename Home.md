@@ -1,3 +1,3 @@
-# Table of contents:
+# Welcome
 
-[Run Experiment On Remote Machines](https://github.com/PMatthaei/ma-league/wiki/Run-experiments-on-remote-machines)
+For navigation between organizational topics please use the sidebar menu to the right.
