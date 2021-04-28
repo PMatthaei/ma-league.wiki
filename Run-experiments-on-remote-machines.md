@@ -1,4 +1,5 @@
-1. Clone repository
+1. Connect to your remote machine via ssh `ssh <user>@<address>`
+1. Clone repository `git clone https://github.com/PMatthaei/ma-league.git`
 2. Navigate to docker folder `cd docker` and run `bash build.sh` script
 3. `screen -ls` to see running screens
 4. `screen -d -m -S <name>` to create named session in detach mode
