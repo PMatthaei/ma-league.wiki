@@ -5,4 +5,5 @@
 4. `screen -d -m -S <name>` to create named session in detach mode
 5. `screen -r <name>` to re-attach screen
 6. Run experiment via `bash run.sh` within screen
-7. `Ctrl-A+Ctrl-D` to detach from within screen
+7. Follow the run configuration process presented by the script
+8. `Ctrl-A+Ctrl-D` to detach from within screen
