@@ -1,5 +1,5 @@
 * Battle metrics do not add up
-Current supporte metrics for battles are:
+Current supported metrics for battles are:
     * `won_home_mean`: Home team has defeated away
     * `won_away_mean`: Away team has defeated home
     * `draw_mean`: Neither team won (episode limit reached) or both won due to defeating each other in the same time step
