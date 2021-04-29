@@ -1,4 +1,4 @@
-## Environment and experiment configuration
+## Environment and experiment parameters
 
 |  Variable        | Values           | Effect  |
 | ------------- |:-------------:| -----:|
