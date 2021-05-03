@@ -1,4 +1,23 @@
-## Environment and experiment parameters
+## League Parameters
+|  Variable        | Values           | Effect  |
+| ------------- |:-------------:| -----:|
+| `team_size`      | `int` | Defines the size of a team within the league. Only same size teams are currently reported. |
+| `league_play_time_mins`      | `int` | Defines the time in mins each league match is running. |
+
+## Environment parameters
+|  Variable        | Values           | Effect  |
+| ------------- |:-------------:| -----:|
+| `play_mode`      | `normal/self/league` |  |
+| `headless`      | `True/False` |  |
+| `record`      | `True/False` |  |
+| `fps`      | `int` |  |
+| `draw_grid`      | `True/False` |  |
+| `infos`      | `True/False` |  |
+| `global_reward`      | `True/False` |  |
+| `grid_size`      | `True/False` |  |
+| `match_build_plan`      | `medium` |  |
+
+## Experiment parameters
 
 |  Variable        | Values           | Effect  |
 | ------------- |:-------------:| -----:|
