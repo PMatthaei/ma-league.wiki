@@ -3,6 +3,7 @@
 | ------------- |:-------------:| -----:|
 | `team_size`      | `int` | Defines the size of a team within the league. Only same size teams are currently reported. |
 | `league_play_time_mins`      | `int` | Defines the time in mins each league match is running. |
+| `league_runtime_hours`      | `int` | Defines the time in hours the league is running. |
 
 ## Environment parameters
 |  Variable        | Values           | Effect  |
