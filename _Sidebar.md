@@ -12,3 +12,4 @@
 [started]: https://github.com/PMatthaei/ma-league/wiki/Getting-started
 [config]: https://github.com/PMatthaei/ma-league/wiki/Configure-your-experiment
 [issues]: https://github.com/PMatthaei/ma-league/wiki/Known-Issues-and-Errors
+[help]: https://github.com/PMatthaei/ma-league/wiki/Help
