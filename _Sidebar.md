@@ -1,6 +1,7 @@
 * [Home][home]
 * [Getting Started][started]
 * [Configure Experiments][config]
+    * [Tensorboard][tb]
 * [Run Experiments][home]
     * [Locally][locally]
     * [On remote machines][remote]
@@ -13,6 +14,7 @@
 [started]: https://github.com/PMatthaei/ma-league/wiki/Getting-started
 
 [config]: https://github.com/PMatthaei/ma-league/wiki/Configure-your-experiment
+[tb]: https://github.com/PMatthaei/ma-league/wiki/Tensorboard
 
 [locally]: https://github.com/PMatthaei/ma-league/wiki/Run-experiments-locally
 [remote]: https://github.com/PMatthaei/ma-league/wiki/Run-experiments-on-remote-machines
