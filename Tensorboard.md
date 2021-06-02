@@ -4,3 +4,6 @@ Experiments can be configured to visualize metrics in tensorboard. (Models are c
 2. Start Tensorboard by running: `tensorboard --logdir <project path>/results/tb_logs`
 
 Your runs should be listed with timestamp.
+
+Links:
+https://pytorch.org/tutorials/intermediate/tensorboard_tutorial.html
